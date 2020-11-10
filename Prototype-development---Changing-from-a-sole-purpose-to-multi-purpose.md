@@ -6,4 +6,4 @@ So I set out to develop the application into a more social format for users to t
 
 An article section was proposed by a test user who stated that articles regarding injustices around the community, and on articles about crime prevention. 
 
-An article format was easy enough to code by HTML and swift. I believe this adds to an important aspect of the application.
+An article format was easy enough to code by CSS. I believe this adds to an important aspect of the application.
